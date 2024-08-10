@@ -1,18 +1,18 @@
 ## Entregables
 
-1. ### Acta de Constitución
+### 1. Acta de Constitución
 
 [Enlace al documento]()
 
-2. ### Creación de Tableros
+### 2. Creación de Tableros
 
 * Tablero de tareas del proyecto (GitHub) -> [Enlace al tablero]()
 * Tablero de seguimiento del proyecto (Jira) -> [Enlace al tablero]()
 
-3. ### Creación de Epicas y Features
+### 3. Creación de Epicas y Features
 
 [Enlace]
 
-4. ### Video en VoiceThread
+### 4. Video en VoiceThread
 
 [Enlace al video]()
