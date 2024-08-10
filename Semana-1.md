@@ -13,6 +13,6 @@
 
 [Enlace]
 
-### 4. Video en VoiceThread
+### 4. Video de evidencia en VoiceThread
 
 [Enlace al video]()
