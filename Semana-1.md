@@ -2,7 +2,7 @@
 
 ### 1. Acta de Constitución
 
-[Enlace al documento]()
+[Enlace al documento](https://drive.google.com/file/d/1Pu_lk7ayIrnqbdvRZ4v3H9cY38kxKckt/view?usp=sharing)
 
 ### 2. Creación de Tableros
 
