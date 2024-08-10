@@ -15,7 +15,8 @@ El proyecto para la empresa ABCall corresponde al proyecto final de la maestria 
 
 ## Enlaces de Interes
 
-1. [Enlace al tablero GitHub](https://github.com/orgs/MISW-Basinglo/projects/1)
+1. Enlace al tablero GitHub: [URL](https://github.com/orgs/MISW-Basinglo/projects/1)
+2. Enlace al tablero JIRA: [URL](https://uniandes-team6-basinglo.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
 ## Reglas del equipo
 
