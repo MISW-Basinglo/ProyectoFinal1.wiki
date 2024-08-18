@@ -8,7 +8,7 @@
 
 [Enlace al documento](https://drive.google.com/open?id=1QWTACGJxf3AmPlOCVHykRXIDUm1BFHxD&usp=drive_fs)
 
-[Tablero BackLog de Arquitectura](https://uniandes-team6-basinglo.atlassian.net/jira/software/projects/MISW/boards/1/backlog?epics=visible)
+[Tablero Backlog de Arquitectura](https://uniandes-team6-basinglo.atlassian.net/jira/software/projects/MISW/boards/1/backlog?epics=visible)
 
 ### 3. Documento de estrategia de pruebas  
 
