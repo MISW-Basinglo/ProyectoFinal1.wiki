@@ -28,4 +28,4 @@ https://github.com/orgs/MISW-Basinglo/projects/1/views/1
 
 ### 6. Video de evidencia en VoiceThread
 
-[Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28576040)
+[Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28631425)
