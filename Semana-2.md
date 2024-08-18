@@ -20,6 +20,12 @@
 
 [Enlace al documento](https://drive.google.com/open?id=1QIZ7LXwBsFEXE3Fi1J-THjiG-cr6Bvar&usp=drive_fs)
 
-### 5. Video de evidencia en VoiceThread
+https://github.com/orgs/MISW-Basinglo/projects/1/views/1
+
+### 5. Board del proyecto actualizado
+
+[Enlace al board](https://github.com/orgs/MISW-Basinglo/projects/1/views/1)
+
+### 6. Video de evidencia en VoiceThread
 
 [Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28576040)
