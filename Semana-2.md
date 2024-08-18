@@ -1,1 +1,23 @@
-se
+## Entregables
+
+### 1.Documento de alcance del Proyecto
+
+[Enlace al documento](https://drive.google.com/file/d/1Qx105RGX5xsZpp6BWwfucwz_s5IQMNXc/view?usp=sharing)
+
+### 2. Hoja de trabajo con objetivos, restricciones,  requisitos de calidad  e historias de arquitectura en la plataforma escogida (DevOps, Jira, GitHub)
+
+[Enlace al documento](https://drive.google.com/open?id=1QWTACGJxf3AmPlOCVHykRXIDUm1BFHxD&usp=drive_fs)
+
+### 3. Documento de estrategia de pruebas  
+
+[Enlace al documento](https://drive.google.com/open?id=1QgofgqZwyeXMUYiUPXfmmthFWTmNLi4G&usp=drive_fs)
+
+### 4. Visión de arquitectura
+
+[Enlace a Diagramas en Draw.IO](https://drive.google.com/file/d/191VGBVl4aQe_FdSHGfDtrwcoSiC_CnM6/view?usp=sharing) 
+
+[Enlace al documento](https://drive.google.com/open?id=1QIZ7LXwBsFEXE3Fi1J-THjiG-cr6Bvar&usp=drive_fs)
+
+### 5. Video de evidencia en VoiceThread
+
+[Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28576040)
