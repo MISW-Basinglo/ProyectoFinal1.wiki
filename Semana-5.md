@@ -24,4 +24,4 @@
 
 ### 5. Video con evidencias
 
-[Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28902286)
+[Enlace al video](https://uniandes.voicethread.com/myvoice/thread/28965222)
