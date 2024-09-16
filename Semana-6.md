@@ -10,9 +10,9 @@
 
 ### 2. Avance del prototipo  (mockup) web/móvil.
 
-[Enlace al prototipo figma Movil]()
+[Enlace al prototipo figma Movil](https://www.figma.com/design/7RJNVcFyGV2X6DQYanWs1q/ABCall?node-id=784-686&node-type=canvas&t=1iQYmotSIGJTpTch-0)
 
-[Enlace al prototipo figma Web]()
+[Enlace al prototipo figma Web](https://www.figma.com/design/7RJNVcFyGV2X6DQYanWs1q/ABCall?node-id=784-686&node-type=canvas&t=1iQYmotSIGJTpTch-0)
 
 ### 3. Actualización documento de arquitectura
 
