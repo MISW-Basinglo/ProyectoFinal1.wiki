@@ -2,11 +2,11 @@
 
 ### 1.Avance Experimentos
 
-[Enlace al documento de Avance de Experimento 1]()
+[Enlace al documento de Avance de Experimento 1](https://drive.google.com/file/d/1jf39844Oljb8Y5GjYWa9Iht9I0yN3GVJ/view?usp=sharing)
 
-[Enlace al documento de Avance de Experimento 2](https://docs.google.com/presentation/d/15Of0-gXHvaR7W-bNbYTuYq8UoirdR-G5/edit?usp=sharing&ouid=102956759349957572463&rtpof=true&sd=true)
+[Enlace al documento de Avance de Experimento 2](https://drive.google.com/file/d/1jf39844Oljb8Y5GjYWa9Iht9I0yN3GVJ/view?usp=sharing)
 
-[Enlace al documento de Avance de Experimento 3]()
+[Enlace al documento de Avance de Experimento 3](https://drive.google.com/file/d/1iJGudGFUHPTu3zsZ-uS8D1GPAW6hHcAe/view)
 
 ### 2. Avance del prototipo  (mockup) web/móvil.
 
