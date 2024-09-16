@@ -1,6 +1,6 @@
 ## Entregables
 
-### 1.Avance Experimentos
+### 1. Avance Experimentos
 
 [Enlace al documento de Avance de Experimento 1](https://drive.google.com/file/d/1jf39844Oljb8Y5GjYWa9Iht9I0yN3GVJ/view?usp=sharing)
 
