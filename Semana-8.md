@@ -43,3 +43,4 @@
 
 ### 10. Video final
 - [Video en drive](https://drive.google.com/file/d/1h4nyy48hdZtwxG7UgV6e0quwwwPvUDji/view?usp=sharing)
+- [Video en VoiceThread](https://voicethread.com/myvoice/thread/29145901/163971192)
