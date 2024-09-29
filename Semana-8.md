@@ -25,6 +25,7 @@
 
 - [Enlace al Tablero de trabajo](https://github.com/orgs/MISW-Basinglo/projects/1/views/1)
 - [Enlace al Backlog](https://uniandes-team6-basinglo.atlassian.net/jira/software/projects/MISW/boards/1/backlog?epics=visible)
+- [Enlace al sprint 1 con HUs detalladas](https://uniandes-team6-basinglo.atlassian.net/jira/software/projects/MISW/boards/1/backlog)
 
 ### 6. Lecciones aprendidas
 - [Enlace de lecciones aprendidas](https://drive.google.com/file/d/1bM3OXmR3WFL-zBlZmdHsD25CoEaatq1q/view?usp=sharing)
