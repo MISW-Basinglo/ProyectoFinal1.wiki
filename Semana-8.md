@@ -31,3 +31,9 @@
 
 ### 7. Presentación final
 - [Enlace a presentación final](https://drive.google.com/file/d/1xEeBLLASpBVUtjmzMJB-93oiBFVGiPMI/view?usp=sharing)
+
+### 8. Guia de usuarios
+- [Usuario cliente](https://drive.google.com/file/d/1hdcLynAtjfDE3uW2yTdcZLcZNmSP05H_/view?usp=sharing)
+- [Usuario agente](https://drive.google.com/file/d/17ay9Z9Uyh-7EkoYimYLX2oE44u2RdY6O/view?usp=sharing)
+- [Usuario admin](https://drive.google.com/file/d/1CJrKkqvar3NjXffpjUQ5yu8tcd_akWGy/view?usp=sharing)
+- [Usuario final](https://drive.google.com/file/d/1HZWvF3yfkp_CgwlmcT7Uvl3uUkqihO0R/view?usp=sharing)
